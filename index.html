@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CryptoLand — Portofelul tău crypto, simplu și sigur</title>
+  <meta name="description" content="Gestionează Bitcoin, Ethereum și peste 500 de criptomonede dintr-un singur loc. Fără comisioane ascunse." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon inline -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230A0A0B'/><text x='50%' y='55%' font-size='18' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='900' fill='%2300E676'>C</text></svg>" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Navigare principală">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="CryptoLand Acasă">
+        <div class="nav-logo-icon">C</div>
+        CryptoLand
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#hero" class="active">Portofel</a></li>
+        <li><a href="#features">Tranzacții</a></li>
+        <li><a href="#portfolio">Piețe</a></li>
+        <li><a href="#security">Securitate</a></li>
+        <li><a href="#cta">Prețuri</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-outline">Autentificare</a>
+        <a href="#" class="btn btn-primary">Creează cont</a>
+      </div>
+
+      <button class="nav-toggle" aria-label="Deschide meniu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+       HERO
+  ══════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- Left -->
+        <div class="hero-left">
+          <div class="hero-badge fade-up">
+            <span class="badge badge-live">Disponibil acum în Moldova</span>
+          </div>
+          <h1 class="hero-title fade-up fade-up-delay-1">
+            Portofelul tău<br>crypto,<br>
+            <span>simplu și sigur</span>
+          </h1>
+          <p class="hero-subtitle fade-up fade-up-delay-2">
+            Gestionează Bitcoin, Ethereum și peste 500 de criptomonede dintr-un
+            singur loc. Fără comisioane ascunse.
+          </p>
+          <div class="hero-actions fade-up fade-up-delay-3">
+            <a href="#" class="btn btn-primary">Începe gratuit →</a>
+            <a href="#" class="btn btn-outline">Vezi demonstrație</a>
+          </div>
+          <div class="hero-stats fade-up fade-up-delay-4">
+            <div class="hero-stat">
+              <div class="hero-stat-value">
+                $<span data-target="2400" data-prefix="" data-suffix="">0</span>M
+              </div>
+              <div class="hero-stat-label">Volum gestionat</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">
+                <span data-target="850000" data-suffix="">0</span>
+              </div>
+              <div class="hero-stat-label">Utilizatori activi</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">
+                <span data-target="500" data-suffix="+">0</span>
+              </div>
+              <div class="hero-stat-label">Criptomonede</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right — Wallet Card -->
+        <div class="hero-right fade-up fade-up-delay-2">
+          <div class="wallet-card">
+            <div class="wc-header">
+              <div>
+                <div class="wc-label">SOLD TOTAL</div>
+                <div class="wc-total">$48,241.90</div>
+                <div class="wc-change">▲ +5.24% astăzi</div>
+              </div>
+              <div class="wc-addr">0x4f3c...9a2d</div>
+            </div>
+
+            <div class="wc-coins">
+              <div class="wc-coin">
+                <div class="wc-coin-name">
+                  <span>₿</span>
+                  <span class="wc-coin-sym">Bitcoin</span>
+                </div>
+                <div class="wc-coin-val">$31,420</div>
+                <div class="wc-coin-change">▲ +2.1% &nbsp;|&nbsp; 0.482 BTC</div>
+              </div>
+              <div class="wc-coin">
+                <div class="wc-coin-name">
+                  <span>Ξ</span>
+                  <span class="wc-coin-sym">Ethereum</span>
+                </div>
+                <div class="wc-coin-val">$5,870</div>
+                <div class="wc-coin-change">▲ +4.6% &nbsp;|&nbsp; 3.21 ETH</div>
+              </div>
+            </div>
+
+            <div class="wc-actions">
+              <button class="wc-action-btn">
+                <div class="wc-action-icon">↑</div>
+                Trimite
+              </button>
+              <button class="wc-action-btn">
+                <div class="wc-action-icon">↓</div>
+                Primește
+              </button>
+              <button class="wc-action-btn">
+                <div class="wc-action-icon">⇌</div>
+                Swap
+              </button>
+              <button class="wc-action-btn">
+                <div class="wc-action-icon">+</div>
+                Cumpără
+              </button>
+            </div>
+
+            <div class="wc-chart">
+              <div class="wc-chart-label">
+                <span>Performanță portofel</span>
+                <div class="wc-chart-tabs">
+                  <span class="wc-chart-tab active">1Z</span>
+                  <span class="wc-chart-tab">1S</span>
+                  <span class="wc-chart-tab">1L</span>
+                  <span class="wc-chart-tab">1A</span>
+                </div>
+              </div>
+              <div class="mini-chart">
+                <svg id="mini-chart" class="mini-chart" style="width:100%;height:60px;" preserveAspectRatio="none"></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       TICKER
+  ══════════════════════════════════ -->
+  <div class="ticker" role="marquee" aria-label="Prețuri live criptomonede">
+    <div class="ticker-track" id="ticker-track">
+      <!-- Items duplicated for infinite loop -->
+      <div class="ticker-item" data-sym="BTC">
+        <span class="ticker-sym">BTC</span>
+        <span class="ticker-price">$65,421</span>
+        <span class="ticker-chg up">▲ 2.10%</span>
+      </div>
+      <div class="ticker-item" data-sym="ETH">
+        <span class="ticker-sym">ETH</span>
+        <span class="ticker-price">$3,182</span>
+        <span class="ticker-chg up">▲ 4.60%</span>
+      </div>
+      <div class="ticker-item" data-sym="SOL">
+        <span class="ticker-sym">SOL</span>
+        <span class="ticker-price">$142.80</span>
+        <span class="ticker-chg up">▲ 7.20%</span>
+      </div>
+      <div class="ticker-item" data-sym="BNB">
+        <span class="ticker-sym">BNB</span>
+        <span class="ticker-price">$411.20</span>
+        <span class="ticker-chg down">▼ 0.80%</span>
+      </div>
+      <div class="ticker-item" data-sym="ADA">
+        <span class="ticker-sym">ADA</span>
+        <span class="ticker-price">$0.4821</span>
+        <span class="ticker-chg up">▲ 1.90%</span>
+      </div>
+      <div class="ticker-item" data-sym="AVAX">
+        <span class="ticker-sym">AVAX</span>
+        <span class="ticker-price">$38.92</span>
+        <span class="ticker-chg up">▲ 3.40%</span>
+      </div>
+      <div class="ticker-item" data-sym="MATIC">
+        <span class="ticker-sym">MATIC</span>
+        <span class="ticker-price">$0.892</span>
+        <span class="ticker-chg up">▲ 5.10%</span>
+      </div>
+      <!-- Duplicate for seamless scroll -->
+      <div class="ticker-item" data-sym="BTC">
+        <span class="ticker-sym">BTC</span>
+        <span class="ticker-price">$65,421</span>
+        <span class="ticker-chg up">▲ 2.10%</span>
+      </div>
+      <div class="ticker-item" data-sym="ETH">
+        <span class="ticker-sym">ETH</span>
+        <span class="ticker-price">$3,182</span>
+        <span class="ticker-chg up">▲ 4.60%</span>
+      </div>
+      <div class="ticker-item" data-sym="SOL">
+        <span class="ticker-sym">SOL</span>
+        <span class="ticker-price">$142.80</span>
+        <span class="ticker-chg up">▲ 7.20%</span>
+      </div>
+      <div class="ticker-item" data-sym="BNB">
+        <span class="ticker-sym">BNB</span>
+        <span class="ticker-price">$411.20</span>
+        <span class="ticker-chg down">▼ 0.80%</span>
+      </div>
+      <div class="ticker-item" data-sym="ADA">
+        <span class="ticker-sym">ADA</span>
+        <span class="ticker-price">$0.4821</span>
+        <span class="ticker-chg up">▲ 1.90%</span>
+      </div>
+      <div class="ticker-item" data-sym="AVAX">
+        <span class="ticker-sym">AVAX</span>
+        <span class="ticker-price">$38.92</span>
+        <span class="ticker-chg up">▲ 3.40%</span>
+      </div>
+      <div class="ticker-item" data-sym="MATIC">
+        <span class="ticker-sym">MATIC</span>
+        <span class="ticker-price">$0.892</span>
+        <span class="ticker-chg up">▲ 5.10%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════
+       FEATURES
+  ══════════════════════════════════ -->
+  <section class="section features" id="features">
+    <div class="container">
+      <p class="section-tag fade-up">DE CE CRYPTOLAND</p>
+      <h2 class="section-head fade-up fade-up-delay-1">
+        Simplu pentru toți,<br>puternic pentru experți
+      </h2>
+      <p class="section-sub fade-up fade-up-delay-2">
+        Tot ce ai nevoie pentru a gestiona, cumpăra și schimba criptomonede în siguranță.
+      </p>
+
+      <div class="features-grid">
+        <div class="feat-card fade-up">
+          <div class="feat-icon">🔐</div>
+          <div class="feat-title">Securitate avansată</div>
+          <div class="feat-sub">MPC + HSM</div>
+          <p class="feat-desc">
+            Criptare AES-256, autentificare biometrică și backup securizat. Cheile tale rămân ale tale.
+          </p>
+        </div>
+        <div class="feat-card fade-up fade-up-delay-1">
+          <div class="feat-icon">⚡</div>
+          <div class="feat-title">Tranzacții rapide</div>
+          <div class="feat-sub">Gas optimizat</div>
+          <p class="feat-desc">
+            Confirmare în secunde pe Layer 2. Taxe minime, viteză maximă pe toate rețelele.
+          </p>
+        </div>
+        <div class="feat-card fade-up fade-up-delay-2">
+          <div class="feat-icon">📊</div>
+          <div class="feat-title">Analitics în timp real</div>
+          <div class="feat-sub">Date live</div>
+          <p class="feat-desc">
+            Urmărește performanța, P&L și distribuția activelor cu grafice clare și detaliate.
+          </p>
+        </div>
+        <div class="feat-card fade-up fade-up-delay-1">
+          <div class="feat-icon">🌐</div>
+          <div class="feat-title">Multi chain</div>
+          <div class="feat-sub">20+ rețele</div>
+          <p class="feat-desc">
+            Ethereum, Solana, BNB, Polygon și alte 16 rețele dintr-un singur loc.
+          </p>
+        </div>
+        <div class="feat-card fade-up fade-up-delay-2">
+          <div class="feat-icon">🔄</div>
+          <div class="feat-title">Swap integrat</div>
+          <div class="feat-sub">Best price routing</div>
+          <p class="feat-desc">
+            Cel mai bun preț agregat din peste 30 de exchange-uri descentralizate.
+          </p>
+        </div>
+        <div class="feat-card fade-up fade-up-delay-3">
+          <div class="feat-icon">🏦</div>
+          <div class="feat-title">Staking & DeFi</div>
+          <div class="feat-sub">APY până la 18%</div>
+          <p class="feat-desc">
+            Câștigă randamente pasive sau acces direct la protocoalele DeFi majore.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       PORTFOLIO
+  ══════════════════════════════════ -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="portfolio-inner">
+
+        <!-- Card -->
+        <div class="portfolio-card fade-up">
+          <div class="pc-header">
+            <div>
+              <div class="pc-title">Portofoliu meu</div>
+              <div class="pc-value">$48,241</div>
+              <div class="pc-change">▲ +$2,401 luna aceasta</div>
+            </div>
+            <button class="pc-view-btn">VIZUALIZARE PORTOFOLIU</button>
+          </div>
+
+          <div class="chart-container">
+            <canvas id="portfolio-chart" style="width:100%;height:100%;"></canvas>
+          </div>
+
+          <div class="pc-assets">
+            <div class="pc-asset">
+              <div class="pc-asset-icon">₿</div>
+              <div class="pc-asset-info">
+                <div class="pc-asset-name">Bitcoin</div>
+                <div class="pc-asset-pct">65%</div>
+              </div>
+              <div class="pc-asset-bar-wrap">
+                <div class="pc-asset-bar" style="width:65%"></div>
+              </div>
+              <div class="pc-asset-val">
+                <div class="pc-asset-usd">$31,357</div>
+              </div>
+            </div>
+            <div class="pc-asset">
+              <div class="pc-asset-icon">Ξ</div>
+              <div class="pc-asset-info">
+                <div class="pc-asset-name">Ethereum</div>
+                <div class="pc-asset-pct">22%</div>
+              </div>
+              <div class="pc-asset-bar-wrap">
+                <div class="pc-asset-bar" style="width:22%"></div>
+              </div>
+              <div class="pc-asset-val">
+                <div class="pc-asset-usd">$10,613</div>
+              </div>
+            </div>
+            <div class="pc-asset">
+              <div class="pc-asset-icon">◎</div>
+              <div class="pc-asset-info">
+                <div class="pc-asset-name">Solana</div>
+                <div class="pc-asset-pct">8%</div>
+              </div>
+              <div class="pc-asset-bar-wrap">
+                <div class="pc-asset-bar" style="width:8%"></div>
+              </div>
+              <div class="pc-asset-val">
+                <div class="pc-asset-usd">$3,859</div>
+              </div>
+            </div>
+            <div class="pc-asset">
+              <div class="pc-asset-icon">₮</div>
+              <div class="pc-asset-info">
+                <div class="pc-asset-name">USDT</div>
+                <div class="pc-asset-pct">5%</div>
+              </div>
+              <div class="pc-asset-bar-wrap">
+                <div class="pc-asset-bar" style="width:5%"></div>
+              </div>
+              <div class="pc-asset-val">
+                <div class="pc-asset-usd">$2,412</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pc-txs">
+            <div class="pc-txs-label">TRANZACȚII RECENTE</div>
+            <div class="pc-tx">
+              <div class="pc-tx-icon">↓</div>
+              <div class="pc-tx-info">
+                <div class="pc-tx-name">Primit ETH</div>
+                <div class="pc-tx-time">Azi, 14:32</div>
+              </div>
+              <div class="pc-tx-val">
+                <div class="pc-tx-amount">+0.5 ETH</div>
+                <div class="pc-tx-usd">+$1,591</div>
+              </div>
+            </div>
+            <div class="pc-tx">
+              <div class="pc-tx-icon">⇌</div>
+              <div class="pc-tx-info">
+                <div class="pc-tx-name">Swap BTC → ETH</div>
+                <div class="pc-tx-time">Ieri, 09:15</div>
+              </div>
+              <div class="pc-tx-val">
+                <div class="pc-tx-amount" style="color:rgba(255,255,255,0.6)">0.02 BTC</div>
+                <div class="pc-tx-usd">$1,308</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="portfolio-content">
+          <p class="section-tag fade-up">VIZUALIZARE PORTOFOLIU</p>
+          <h2 class="fade-up fade-up-delay-1">
+            Controlul complet<br>al activelor tale
+          </h2>
+          <p class="fade-up fade-up-delay-2">
+            Un panou de control clar și intuitiv care îți arată exact unde se află banii tăi.
+          </p>
+          <ul class="check-list fade-up fade-up-delay-3">
+            <li class="check-item">
+              <div class="check-icon">✓</div>
+              Alerte automate de preț și portofoliu
+            </li>
+            <li class="check-item">
+              <div class="check-icon">✓</div>
+              Export CSV pentru declarații fiscale
+            </li>
+            <li class="check-item">
+              <div class="check-icon">✓</div>
+              Sincronizare cu exchange-uri externe
+            </li>
+            <li class="check-item">
+              <div class="check-icon">✓</div>
+              Rapoarte de profit și pierdere detaliate
+            </li>
+          </ul>
+          <a href="#" class="btn btn-primary fade-up fade-up-delay-4">Deschide panoul meu →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       NETWORKS
+  ══════════════════════════════════ -->
+  <div class="networks">
+    <div class="container">
+      <div class="networks-inner">
+        <span class="networks-label">REȚELE SUPORTATE</span>
+        <div class="networks-divider"></div>
+        <div class="networks-list">
+          <div class="network-chip"><span class="net-icon">₿</span> Bitcoin</div>
+          <div class="network-chip"><span class="net-icon">Ξ</span> Ethereum</div>
+          <div class="network-chip"><span class="net-icon">◎</span> Solana</div>
+          <div class="network-chip"><span class="net-icon">B</span> BNB Chain</div>
+          <div class="network-chip"><span class="net-icon">P</span> Polygon</div>
+          <div class="network-chip"><span class="net-icon">A</span> Avalanche</div>
+          <div class="network-chip"><span class="net-icon">◈</span> Arbitrum</div>
+          <div class="network-chip"><span class="net-icon">⊕</span> Optimism</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════
+       SECURITY
+  ══════════════════════════════════ -->
+  <section class="section security" id="security">
+    <div class="container">
+      <div class="security-inner">
+
+        <!-- Left content -->
+        <div class="security-content">
+          <p class="section-tag fade-up">SECURITATE</p>
+          <h2 class="fade-up fade-up-delay-1">
+            Protecție serioasă<br>pentru bani serioși
+          </h2>
+          <p class="fade-up fade-up-delay-2">
+            Activele tale sunt protejate cu aceeași tehnologie folosită de băncile de top.
+          </p>
+
+          <div class="sec-status-card fade-up fade-up-delay-3">
+            <div class="sec-status-title">STATUS CONT</div>
+            <div class="sec-status-list">
+              <div class="sec-status-item">
+                <span class="sec-status-name">Autentificare 2FA</span>
+                <span class="sec-badge on">Activat</span>
+              </div>
+              <div class="sec-status-item">
+                <span class="sec-status-name">Backup frază seed</span>
+                <span class="sec-badge on">Salvat</span>
+              </div>
+              <div class="sec-status-item">
+                <span class="sec-status-name">Blocare biometrică</span>
+                <span class="sec-badge on">Activat</span>
+              </div>
+              <div class="sec-status-item">
+                <span class="sec-status-name">Whitelist adrese</span>
+                <span class="sec-badge warn">Recomandat</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right grid -->
+        <div class="security-grid">
+          <div class="sec-card fade-up">
+            <div class="sec-card-num">01</div>
+            <div class="sec-card-title">Criptare AES-256</div>
+            <div class="sec-card-sub"></div>
+            <p class="sec-card-desc">
+              Datele criptate local. Nu avem acces la cheile private.
+            </p>
+          </div>
+          <div class="sec-card fade-up fade-up-delay-1">
+            <div class="sec-card-num">02</div>
+            <div class="sec-card-title">MPC Technology</div>
+            <div class="sec-card-sub"></div>
+            <p class="sec-card-desc">
+              Cheile distribuite elimină orice punct de eșec.
+            </p>
+          </div>
+          <div class="sec-card fade-up fade-up-delay-2">
+            <div class="sec-card-num">03</div>
+            <div class="sec-card-title">Audit independent</div>
+            <div class="sec-card-sub"></div>
+            <p class="sec-card-desc">
+              Verificat de firme externe. Rapoartele sunt publice.
+            </p>
+          </div>
+          <div class="sec-card fade-up fade-up-delay-3">
+            <div class="sec-card-num">04</div>
+            <div class="sec-card-title">Anti phishing</div>
+            <div class="sec-card-sub"></div>
+            <p class="sec-card-desc">
+              Detectare automată site-uri malițioase, alerte în timp real.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       CTA
+  ══════════════════════════════════ -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-inner">
+        <h2 class="fade-up">
+          Începe să investești<br>cu CryptoLand azi
+        </h2>
+        <p class="fade-up fade-up-delay-1">
+          Cont gratuit. Fără comisioane ascunse. Setup în 2 minute.
+        </p>
+        <div class="cta-actions fade-up fade-up-delay-2">
+          <a href="#" class="btn btn-green">Creează cont gratuit →</a>
+          <a href="#" class="btn btn-dark">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M11.5 1H4.5C3.67 1 3 1.67 3 2.5v11c0 .83.67 1.5 1.5 1.5h7c.83 0 1.5-.67 1.5-1.5v-11C13 1.67 12.33 1 11.5 1zM8 13.5a.75.75 0 110-1.5.75.75 0 010 1.5z" fill="currentColor" opacity=".7"/>
+            </svg>
+            App Store
+          </a>
+          <a href="#" class="btn btn-dark">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M2 3l5 5-5 5V3zm0 0l12 5-12 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+            </svg>
+            Google Play
+          </a>
+        </div>
+        <p class="cta-note fade-up fade-up-delay-3">Descarcă pe App Store sau Google Play</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="nav-logo-icon">C</div>
+            CryptoLand
+          </div>
+          <p class="footer-brand-desc">
+            Portofelul crypto simplu și sigur pentru utilizatorii din Europa.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">PRODUS</div>
+          <ul>
+            <li><a href="#">Portofel</a></li>
+            <li><a href="#">Swap</a></li>
+            <li><a href="#">Staking</a></li>
+            <li><a href="#">DeFi</a></li>
+            <li><a href="#">NFT</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">COMPANIE</div>
+          <ul>
+            <li><a href="#">Despre noi</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Cariere</a></li>
+            <li><a href="#">Presă</a></li>
+            <li><a href="#">Audit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">LEGAL</div>
+          <ul>
+            <li><a href="#">Termeni</a></li>
+            <li><a href="#">Confidențialitate</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">GDPR</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 CryptoLand SRL. Toate drepturile rezervate.</p>
+        <div class="footer-social">
+          <button class="social-btn" aria-label="Twitter/X">𝕏</button>
+          <button class="social-btn" aria-label="LinkedIn">in</button>
+          <button class="social-btn" aria-label="Telegram">tg</button>
+          <button class="social-btn" aria-label="Discord">dc</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
